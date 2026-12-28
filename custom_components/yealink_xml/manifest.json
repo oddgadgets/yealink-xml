@@ -2,15 +2,15 @@
   "domain": "yealink_xml",
   "name": "Yealink XML Browser",
   "codeowners": [
-    "@vibribbonee"
+    "@oddgadgets"
   ],
   "config_flow": true,
   "dependencies": [
     "http"
   ],
-  "documentation": "https://github.com/vibribbonee/yealink-xml#readme",
+  "documentation": "https://github.com/oddgadgets/yealink-xml#readme",
   "integration_type": "service",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/vibribbonee/yealink-xml/issues",
+  "issue_tracker": "https://github.com/oddgadgets/yealink-xml/issues",
   "version": "0.4.9"
 }

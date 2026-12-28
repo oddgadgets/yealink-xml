@@ -4,7 +4,7 @@
 
 Turns a Yealink desk phone into a Home Assistant remote: a menu on its screen for lights, switches, locks, scenes and scripts, plus notifications pushed to the phone.
 
-[![Add to Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vibribbonee&repository=yealink-xml&category=integration)
+[![Add to Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=oddgadgets&repository=yealink-xml&category=integration)
 
 <img src="docs/phone.jpg" alt="The Home menu on the phone's screen" width="640">
 
