@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Connect a Yealink phone",
-        "description": "Phone URL: `{phone_url}`\n\nOne URL field: `{embedded_url_template}`",
+        "description": "On the phone's web page, under **Dsskey**, set a key to **XML Browser** and paste:\n\n`{phone_url}`\n\nNo separate login fields there? Use this one instead:\n\n`{embedded_url_template}`",
         "data": {
           "profile_name": "Name",
           "profile_id": "URL name",
@@ -24,7 +24,7 @@
           "menu": {
             "name": "Menu behavior",
             "data": {
-              "tap_behavior": "Selecting an entity",
+              "tap_behavior": "Pressing an item on the phone",
               "after_action": "After an action",
               "show_controls_entry": "Controls entry",
               "state_wait": "Wait for new state"
@@ -59,7 +59,7 @@
       "duplicate_profile": "Another phone already uses this URL name.",
       "invalid_username": "1–15 characters, no colon.",
       "invalid_password": "8–15 characters.",
-      "select_entities": "Pick at least one entity.",
+      "select_entities": "Pick at least one thing to show.",
       "invalid_base_url": "Use an address like http://192.0.2.50:8123, no path.",
       "invalid_tap_behavior": "Pick one of the options.",
       "invalid_after_action": "Pick one of the options.",
@@ -78,7 +78,7 @@
     "step": {
       "init": {
         "title": "Phone settings",
-        "description": "Phone URL: `{phone_url}`\n\nOne URL field: `{embedded_url_template}`",
+        "description": "On the phone's web page, under **Dsskey**, set a key to **XML Browser** and paste:\n\n`{phone_url}`\n\nNo separate login fields there? Use this one instead:\n\n`{embedded_url_template}`",
         "data": {
           "profile_name": "Name",
           "entities": "What it controls",
@@ -93,7 +93,7 @@
           "menu": {
             "name": "Menu behavior",
             "data": {
-              "tap_behavior": "Selecting an entity",
+              "tap_behavior": "Pressing an item on the phone",
               "after_action": "After an action",
               "show_controls_entry": "Controls entry",
               "state_wait": "Wait for new state"
@@ -137,7 +137,7 @@
     "error": {
       "invalid_profile_name": "1–48 characters.",
       "invalid_password": "8–15 characters.",
-      "select_entities": "Pick at least one entity.",
+      "select_entities": "Pick at least one thing to show.",
       "credentials_together": "Enter both a new username and password, or neither.",
       "invalid_username": "1–15 characters, no colon.",
       "invalid_base_url": "Use an address like http://192.0.2.50:8123, no path.",
